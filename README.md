@@ -2,7 +2,7 @@
 
 When an angry and deluded mob conspired to prevent a democratically-elected president from displacing an aspiring dictator, lots of right-thinking Americans decided that they didn't like what the mob and their organizers did, and they tried to hold them all to account. Twitter was abuzz with the manhunt, and web sites began popping up, sharing information about the perpetrators. Some of these sites were very good indeed. But one web site attempted to keep up with them all, and that was detrumpify.org, our first site. We did a fair job collating data collected by other J6 researchers, and we went further, indexing the malefactors who had been identified much earlier by countless anti-fascist researchers, many of whom later were discovered to have been present at the attack on the Capitol. Our own research resulted in the exposure of several previously-unreported Proud Boys and J6ers.
 
-In early 2022, the webmaster for the jan6attack.com and jan6archive.com sites needed to step down to take care of family, so we stepped up. It was around this time that one of Trump's empty-headed bootlickers in Congress complained about "gazpacho police," and so we found inspiration for naming our overall site portfolio.
+In early 2022, the webmaster for the jan6attack.com and jan6archive.com sites needed to step down to take care of family, so we stepped up. It was around this time that one of Trump's empty-headed bootlickers in Congress complained about "gazpacho police," and so we found inspiration for naming our overall site portfolio: Gazpacho Labs.
 
 ## Still here, haters!
 
