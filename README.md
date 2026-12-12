@@ -20,9 +20,9 @@ Many January 6th-related websites have now disappeared or taken their content of
 
 ## Greatest hits
 
-- Leader of orange-hatted Proud Boys at Capitol siege identified as Greg H. Smith following narcotics arrest [link](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb2qel5keh2w).
-- Tina Forte ran against AOC. Her J6 travel buddy was Carl Ulzheimer, a Nazi and a five-families gangster [link](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb3rrahcyq2e).
-- Wanted by MPD in connection with December 12, 2020 street brawl and now identified: Zachary Scot Dotson of Charleston MS [link](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb3ciditl32w).
+- [Leader of orange-hatted Proud Boys at Capitol siege identified as Greg H. Smith following narcotics arrest](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb2qel5keh2w).
+- [Tina Forte ran against AOC. Her J6 travel buddy was Carl Ulzheimer, a Nazi and a five-families gangster](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb3rrahcyq2e).
+- [Wanted by MPD in connection with December 12, 2020 street brawl and now identified: Zachary Scot Dotson of Charleston MS](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb3ciditl32w).
 
 
 ## Contact
