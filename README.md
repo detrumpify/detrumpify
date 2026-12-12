@@ -13,16 +13,16 @@ Many January 6th-related websites have now disappeared or taken their content of
 
 ## In the News
 
-- Interviewed for "January 6 Still Happened," The Atlantic, February 18, 2025
-- Cited in "A multiplex network approach to understanding extremist organizations: A case study of the Proud Boys," Journal of Criminal Justice, January-February 2025
-- Mentioned in "Intercepted" podcast, "Jan. 6 Hearings Point Finger at Donald Trump. But Federal Prosecutors Haven’t Gone That Far," The Intercept, June 15, 2022
-- Cited in "AOC Challenger Tina Forte Promoted and Attended Jan. 6 Capitol Riot," Snopes.com, August 25, 2021
+- Interviewed for "January 6 Still Happened," [The Atlantic](https://www.theatlantic.com/ideas/archive/2025/02/january-6-trump-history/681647/), February 18, 2025
+- Cited in "A multiplex network approach to understanding extremist organizations: A case study of the Proud Boys," [Journal of Criminal Justice](https://www.sciencedirect.com/science/article/pii/S0047235225000029#fn0015), January-February 2025
+- Mentioned in "Intercepted" podcast, "Jan. 6 Hearings Point Finger at Donald Trump. But Federal Prosecutors Haven’t Gone That Far," [The Intercept](https://theintercept.com/2022/06/15/intercepted-jan-6-hearings-prosecutions-racial-justice-protesters/), June 15, 2022
+- Cited in "AOC Challenger Tina Forte Promoted and Attended Jan. 6 Capitol Riot," [Snopes.com](https://www.snopes.com/news/2021/08/25/tina-forte-capitol-riot/), August 25, 2021
 
 ## Greatest hits
 
-- Leader of orange-hatted Proud Boys at Capitol siege identified as Greg H. Smith following narcotics arrest (link).
-- Tina Forte ran against AOC. Her J6 travel buddy was Carl Ulzheimer, a Nazi and a five-families gangster (link).
-- Wanted by MPD in connection with December 12, 2020 street brawl and now identified: Zachary Scot Dotson of Charleston MS (link).
+- Leader of orange-hatted Proud Boys at Capitol siege identified as Greg H. Smith following narcotics arrest [link](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb2qel5keh2w).
+- Tina Forte ran against AOC. Her J6 travel buddy was Carl Ulzheimer, a Nazi and a five-families gangster [link](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb3rrahcyq2e).
+- Wanted by MPD in connection with December 12, 2020 street brawl and now identified: Zachary Scot Dotson of Charleston MS [link](https://bsky.app/profile/gazpacholabs.bsky.social/post/3lb3ciditl32w).
 
 
 ## Contact
